@@ -1,0 +1,13 @@
+# وابستگی‌های سامانه‌ی مدیریت تولید و انبار نوشیدنی (WMS)
+# نصب:  pip install -r requirements.txt
+
+PySide6>=6.6,<7          # رابط کاربری Qt for Python (شامل QtSvg، QtPrintSupport، QtCharts)
+matplotlib>=3.8          # نمودارهای داخل برنامه (بوم Qt)
+openpyxl>=3.1            # خروجی واقعی Excel
+jdatetime>=4.1           # تاریخ شمسی
+arabic-reshaper>=3.0     # شکل‌دهی حروف فارسی در نمودارها
+python-bidi>=0.4         # ترتیب راست‌به‌چپ متن در نمودارها
+Pillow>=10.0             # ساخت آیکن .ico چندسایزی
+
+# فقط برای ساخت فایل اجرایی ویندوز:
+pyinstaller>=6.0
